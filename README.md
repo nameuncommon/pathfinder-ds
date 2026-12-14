@@ -1,5 +1,7 @@
 # pathfinder-ds
 
+**Status:** done (set 2026-12-13 in the system reset)
+
 Pathfinder is a planner, to-do, and notes app for people who think in routes: it treats a day, a project, or a goal as a trail with a destination, and its interface stays out of the way so the plan reads clearly. The product doesn't exist. This repository is a self-initiated concept design system built to demonstrate end-to-end design system range, from brand and design tokens through a hand-mirrored Figma library, a small working code library and a coded phone app flow, for Jake Reategui's portfolio.
 
 Lives in `pathfinder-ds` (syncs via GitHub private `nameuncommon/pathfinder-ds`).
